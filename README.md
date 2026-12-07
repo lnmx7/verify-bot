@@ -2,7 +2,7 @@
 
 > A simple, safe verification bot: an admin runs /verify-setup with the role to grant (and optionally one to remove, like "Unverified"), the bot posts a message with a button, and members click it to get the role and unlock the server. No database and no special intents, since the role ID lives inside the button itself.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/verify-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/verify_bot.zip)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/verify-bot) · [⬇️ Download / تحميل](https://lnmxapp.com/files/verify_bot.zip)
 
 **Version:** 1.0.0  
 **Language:** JavaScript  
@@ -40,6 +40,6 @@ node index.js
 بوت تحقق بسيط وآمن: المدير يكتب /verify-setup ويحدد الرتبة (وممكن رتبة تنشال مثل «غير موثّق») والبوت ينشر رسالة فيها زر، والعضو يضغطه ياخذ الرتبة ويفتح له السيرفر. ما يحتاج قاعدة بيانات ولا Intents خاصة، لأن رقم الرتبة محفوظ داخل الزر نفسه.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/verify-bot/releases)
